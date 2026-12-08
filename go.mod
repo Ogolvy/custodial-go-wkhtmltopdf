@@ -1,3 +1,3 @@
-module github.com/bridgeft/go-wkhtmltopdf
+module github.com/Ogolvy/custodial-go-wkhtmltopdf
 
 go 1.12
